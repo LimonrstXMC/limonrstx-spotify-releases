@@ -7,7 +7,7 @@ Minecraft **1.21.11** için Fabric müzik modu.
 Spotify ve SoundCloud widget’ları, isim üstü şarkı kartları, albüm kapakları, söz widget’ı, Sky Lyrics, temalar ve VIP özellikleri.
 
 ## Kurulum
-Java 21+, Fabric Loader 0.18.2+, Fabric API 0.141.1+ ve Mod Menu 17.0.0+ gerekir. JAR’ı `mods` klasörüne koy; eski spotifyhud JAR’ını kaldır. **Config’i silme.** VDS güncellemesi gerekmez.
+Java 21+, Fabric Loader 0.18.2+, Fabric API 0.141.1+ ve Mod Menu 17.0.0+ gerekir. JAR’ı `mods` klasörüne koy; eski spotifyhud JAR’ını kaldır. **Config’i silme.**.
 
 `O`: Oynatıcı · `Ş`: Ayarlar. Tuşlar Minecraft kontrollerinden değiştirilebilir.
 
